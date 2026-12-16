@@ -70,17 +70,3 @@ segundo-cerebro-linux-programacao/
     └── print-citacao-go.png
 ```
 
----
-
-## ✅ Checklist de Verificação Antes da Submissão
-
-- [x] Cada resposta citada no README mostra explicitamente de qual fonte veio.
-- [x] O notebook abre corretamente pelo link gerado e não contém dados pessoais ou confidenciais.
-- [x] Todos os arquivos citados no README existem na pasta do repositório e possuem conteúdo válido.
-- [x] O link que será enviado para avaliação é o do **repositório do GitHub**, e não o link direto do notebook.
-- [x] O repositório está na sua própria conta do GitHub e configurado como **Público**.
-- [x] O nome do repositório está legível, em letras minúsculas, sem espaços e sem acentos (ex: `segundo-cerebro-linux-programacao`).
-```
-
-
-💡 Posso salvar o conteúdo acima diretamente em um arquivo `.md` no seu ambiente para você baixar, ou ajudar a formular mais perguntas e respostas para rechear ainda mais seu portfólio.
