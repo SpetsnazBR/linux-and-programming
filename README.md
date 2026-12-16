@@ -51,7 +51,7 @@ Abaixo estão exemplos práticos de interações realizadas com o especialista d
 
 
 ## 🔗 Link do Notebook Compartilhado
-* **Acesse o Segundo Cérebro:** [[Cole aqui o link compartilhado do seu NotebookLM]](https://notebook.google.com/notebook/99b3c811-7c1f-4abd-9621-28e198938576?authuser=1)
+* **Acesse o Segundo Cérebro:** https://notebook.google.com/notebook/99b3c811-7c1f-4abd-9621-28e198938576?authuser=1
 
 
 
@@ -63,7 +63,7 @@ segundo-cerebro-linux-programacao/
 ├── materiais/
 │   ├── infografico-sistema-operacional-flexivel.png
 │   ├── mapa-mental-linux-programacao.png
-│   └── resumo-slides.pdf
+│   
 └── evidencias/
     ├── print-citacao-archlinux.png
     ├── print-citacao-astro.png
@@ -82,11 +82,5 @@ segundo-cerebro-linux-programacao/
 - [x] O nome do repositório está legível, em letras minúsculas, sem espaços e sem acentos (ex: `segundo-cerebro-linux-programacao`).
 ```
 
----
-
-### Dicas de Organização no GitHub:
-1. **Nome do Repositório:** Crie o repositório como `segundo-cerebro-linux-programacao` (tudo minúsculo, sem acentos e com hífens).
-2. **Imagens e Evidências:** Salve os prints do chat destacando os marcadores de citação ``, `` e coloque na pasta `evidencias/` do GitHub.
-3. **Infográfico Existente:** Você já possui o infográfico **"Guia de sistema operacional flexível"** gerado no notebook; faça o download dele e adicione na pasta `materiais/`.
 
 💡 Posso salvar o conteúdo acima diretamente em um arquivo `.md` no seu ambiente para você baixar, ou ajudar a formular mais perguntas e respostas para rechear ainda mais seu portfólio.
