@@ -51,7 +51,7 @@ Abaixo estão exemplos práticos de interações realizadas com o especialista d
 
 
 ## 🔗 Link do Notebook Compartilhado
-* **Acesse o Segundo Cérebro:** https://notebook.google.com/notebook/99b3c811-7c1f-4abd-9621-28e198938576?authuser=1
+* **Acesse o Segundo Cérebro:** https://notebook.google.com/notebook/99b3c811-7c1f-4abd-9621-28e198938576
 
 
 
